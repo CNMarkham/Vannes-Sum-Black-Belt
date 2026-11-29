@@ -37,7 +37,10 @@ public class NewRotation : MonoBehaviour
 
     void Update()
     {
-
+        if (Input.GetKey(KeyCode.Space))
+        {
+            return;
+        }
 
         // Add a small hop option to help get out of pools of water
         if (Input.GetKeyDown(KeyCode.Space)){

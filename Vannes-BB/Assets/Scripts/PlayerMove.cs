@@ -17,7 +17,8 @@ public class PlayerMove : MonoBehaviour
     public Animator roll;
     public GameObject jetpackOff;
     public GameObject jetpackOn;
-    public float fuel;
+    public float fuel = 0;
+    public GameObject collected = null;
 
     // Start is called before the first frame update
     void Start()
@@ -26,7 +27,7 @@ public class PlayerMove : MonoBehaviour
         //roll = GetComponent<Animator>();
         bottomRight = corners[1];
         bottomLeft = corners[0];
-
+        fuel = 0;
 
     }
 
@@ -64,11 +65,24 @@ public class PlayerMove : MonoBehaviour
             rotating = false;
         }
 
-        if ((jetpackOn.activeInHierarchy == true || jetpackOff.activeInHierarchy == true) && (Input.GetKey(KeyCode.Space) || Input.GetKey(KeyCode.UpArrow)))
+        if (fuel > 0)
+        {
+            if ((Input.GetKey(KeyCode.Space) || Input.GetKey(KeyCode.UpArrow)))
+            {
+                jetpackOff.SetActive(false);
+                jetpackOn.SetActive(true);
+                rb.AddForce(Vector3.up + (transform.up * 2));
+            }
+            if ((Input.GetKeyUp(KeyCode.Space) || Input.GetKeyUp(KeyCode.UpArrow)))
+            {
+                jetpackOff.SetActive(true);
+                jetpackOn.SetActive(false);
+            }
+        }
+        else
         {
             jetpackOff.SetActive(false);
-            jetpackOn.SetActive(true);
-            rb.AddForce(transform.up * 10);
+            jetpackOn.SetActive(false);
         }
     }
 
@@ -88,6 +102,12 @@ public class PlayerMove : MonoBehaviour
             bouncePadAnimator.SetTrigger("bounce");
             rb.AddForce(Vector2.up * pushForce, ForceMode2D.Impulse);
         }
+
+        if (collision.gameObject.tag == ("Door") && collected != null )
+        {
+            Destroy(collision.gameObject);
+            Destroy(collected);
+        }
     }
     
     private void ResetScene()
@@ -95,10 +115,12 @@ public class PlayerMove : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
-    public void EquipJetpack()
+    public void EquipJetpack(float amt)
     {
         jetpackOff.SetActive(true);
-        fuel = 100f;
+        fuel = amt;
     }
+
     
+
 }
