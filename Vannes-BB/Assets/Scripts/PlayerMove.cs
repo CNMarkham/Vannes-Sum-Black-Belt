@@ -19,6 +19,7 @@ public class PlayerMove : MonoBehaviour
     public GameObject jetpackOn;
     public float fuel = 0;
     public GameObject collected = null;
+    public GameObject JetPackFuel;
 
     // Start is called before the first frame update
     void Start()
@@ -67,11 +68,13 @@ public class PlayerMove : MonoBehaviour
 
         if (fuel > 0)
         {
+            JetPackFuel.SetActive(true);
             if ((Input.GetKey(KeyCode.Space) || Input.GetKey(KeyCode.UpArrow)))
             {
                 jetpackOff.SetActive(false);
                 jetpackOn.SetActive(true);
                 rb.AddForce(Vector3.up + (transform.up * 2));
+                fuel -= Time.deltaTime;
             }
             if ((Input.GetKeyUp(KeyCode.Space) || Input.GetKeyUp(KeyCode.UpArrow)))
             {
