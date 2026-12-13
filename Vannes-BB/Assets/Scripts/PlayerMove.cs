@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class PlayerMove : MonoBehaviour
 {
@@ -20,6 +21,8 @@ public class PlayerMove : MonoBehaviour
     public float fuel = 0;
     public GameObject collected = null;
     public GameObject JetPackFuel;
+    public Image fuelUI;
+    
 
     // Start is called before the first frame update
     void Start()
@@ -69,6 +72,7 @@ public class PlayerMove : MonoBehaviour
         if (fuel > 0)
         {
             JetPackFuel.SetActive(true);
+            fuelUI.fillAmount = fuel / 100;
             if ((Input.GetKey(KeyCode.Space) || Input.GetKey(KeyCode.UpArrow)))
             {
                 jetpackOff.SetActive(false);

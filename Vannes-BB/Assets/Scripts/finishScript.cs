@@ -2,13 +2,16 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class finishScript : MonoBehaviour
 {
+    public GameObject winScreen;
+    public GameObject fuelCanvas;
     // Start is called before the first frame update
     void Start()
     {
-
+        winScreen.SetActive(false);
     }
 
     // Update is called once per frame
@@ -21,7 +24,8 @@ public class finishScript : MonoBehaviour
     {
         if (collision.gameObject.tag == ("Player"))
         {
-            
+            winScreen.SetActive(true);
+            fuelCanvas.SetActive(false);
         }
     }
 }
