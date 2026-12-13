@@ -1073,7 +1073,6 @@ Transform:
   - {fileID: 1569465297}
   - {fileID: 362487427}
   - {fileID: 1086932550}
-  - {fileID: 1363924559}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &116026112
@@ -5851,6 +5850,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6809430242127241071, guid: fac424326c26a854eb2d94798f7ac313, type: 3}
   m_PrefabInstance: {fileID: 621174292}
   m_PrefabAsset: {fileID: 0}
+--- !u!21 &623391943
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cainos/Interactive Pixel Water/Pixel Water
+  m_Shader: {fileID: 4800000, guid: fb2bece584ef8de46908093f3ebc0a23, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientWaveMul: 1
+    - _BlurAmountDeep: 2
+    - _BlurAmountShallow: 0
+    - _DistortionScale: 0.6
+    - _DistortionSpeed: 1
+    - _DistortionStrength: 0.5
+    - _LightShaftDepth: 2
+    - _LightShaftPower: 2
+    - _LightShaftScale: 1.4
+    - _LightShaftSpeed: 0.7
+    - _LightShaftTilt: -0.2
+    - _StencilReference: 123
+    - _SurfaceDistortionMul: 5
+    - _SurfaceThicknessLower: 1
+    - _SurfaceThicknessUpper: 1
+    m_Colors:
+    - _AmbientWaveAmptitude: {r: 0.01, g: 0.007, b: 0.003, a: 0.01}
+    - _AmbientWaveFrequency: {r: 2, g: 4, b: 8, a: 6}
+    - _AmbientWaveSpeed: {r: 4, g: -7, b: 10, a: 0.5}
+    - _LightShaftColor: {r: 0.23137255, g: 0.32156864, b: 0.27058825, a: 0.4}
+    - _SurfaceColorLower: {r: 0.2, g: 0.35, b: 0.28, a: 0.2}
+    - _SurfaceColorUpper: {r: 0.9, g: 1, b: 1, a: 0.14901961}
+    - _UnderwaterTintDeep: {r: 0.8503916, g: 0.9245283, b: 0.8503916, a: 1}
+    - _UnderwaterTintShallow: {r: 1, g: 1, b: 1, a: 1}
+    - _WaterColorDeep: {r: 0.76561946, g: 0.8773585, b: 0.82899386, a: 0.101960786}
+    - _WaterColorShallow: {r: 0.69166076, g: 0.9339623, b: 0.8288935, a: 0}
+  m_BuildTextureStacks: []
 --- !u!1 &635785853
 GameObject:
   m_ObjectHideFlags: 0
@@ -6019,6 +6070,58 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!21 &644809123
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cainos/Interactive Pixel Water/Pixel Water
+  m_Shader: {fileID: 4800000, guid: fb2bece584ef8de46908093f3ebc0a23, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientWaveMul: 1
+    - _BlurAmountDeep: 2
+    - _BlurAmountShallow: 0
+    - _DistortionScale: 0.6
+    - _DistortionSpeed: 1
+    - _DistortionStrength: 0.5
+    - _LightShaftDepth: 2
+    - _LightShaftPower: 2
+    - _LightShaftScale: 1.4
+    - _LightShaftSpeed: 0.7
+    - _LightShaftTilt: -0.2
+    - _StencilReference: 123
+    - _SurfaceDistortionMul: 5
+    - _SurfaceThicknessLower: 1
+    - _SurfaceThicknessUpper: 1
+    m_Colors:
+    - _AmbientWaveAmptitude: {r: 0.01, g: 0.007, b: 0.003, a: 0.01}
+    - _AmbientWaveFrequency: {r: 2, g: 4, b: 8, a: 6}
+    - _AmbientWaveSpeed: {r: 4, g: -7, b: 10, a: 0.5}
+    - _LightShaftColor: {r: 0.23137255, g: 0.32156864, b: 0.27058825, a: 0.4}
+    - _SurfaceColorLower: {r: 0.2, g: 0.35, b: 0.28, a: 0.2}
+    - _SurfaceColorUpper: {r: 0.9, g: 1, b: 1, a: 0.14901961}
+    - _UnderwaterTintDeep: {r: 0.8503916, g: 0.9245283, b: 0.8503916, a: 1}
+    - _UnderwaterTintShallow: {r: 1, g: 1, b: 1, a: 1}
+    - _WaterColorDeep: {r: 0.76561946, g: 0.8773585, b: 0.82899386, a: 0.101960786}
+    - _WaterColorShallow: {r: 0.69166076, g: 0.9339623, b: 0.8288935, a: 0}
+  m_BuildTextureStacks: []
 --- !u!1 &657587387
 GameObject:
   m_ObjectHideFlags: 0
@@ -8532,6 +8635,58 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5325adc9f37a64489a785b7010fd056, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!21 &957568578
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cainos/Interactive Pixel Water/Pixel Water
+  m_Shader: {fileID: 4800000, guid: fb2bece584ef8de46908093f3ebc0a23, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientWaveMul: 0
+    - _BlurAmountDeep: 2
+    - _BlurAmountShallow: 0
+    - _DistortionScale: 0.6
+    - _DistortionSpeed: 1
+    - _DistortionStrength: 0
+    - _LightShaftDepth: 2
+    - _LightShaftPower: 2
+    - _LightShaftScale: 1.4
+    - _LightShaftSpeed: 0.7
+    - _LightShaftTilt: -0.2
+    - _StencilReference: 123
+    - _SurfaceDistortionMul: 5
+    - _SurfaceThicknessLower: 1
+    - _SurfaceThicknessUpper: 1
+    m_Colors:
+    - _AmbientWaveAmptitude: {r: 0.01, g: 0.007, b: 0.003, a: 0.01}
+    - _AmbientWaveFrequency: {r: 2, g: 4, b: 8, a: 6}
+    - _AmbientWaveSpeed: {r: 4, g: -7, b: 10, a: 0.5}
+    - _LightShaftColor: {r: 0.21698111, g: 0.21698111, b: 0.21698111, a: 0.4}
+    - _SurfaceColorLower: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0.2}
+    - _SurfaceColorUpper: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0.30588236}
+    - _UnderwaterTintDeep: {r: 0, g: 0, b: 0, a: 1}
+    - _UnderwaterTintShallow: {r: 0.4528302, g: 0.4528302, b: 0.4528302, a: 1}
+    - _WaterColorDeep: {r: 0, g: 0, b: 0, a: 0.101960786}
+    - _WaterColorShallow: {r: 0, g: 0, b: 0, a: 0.49019608}
+  m_BuildTextureStacks: []
 --- !u!1 &969177167
 GameObject:
   m_ObjectHideFlags: 0
@@ -8984,6 +9139,58 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.16, y: 0.7518266}
   m_EdgeRadius: 0
+--- !u!21 &1107663656
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cainos/Interactive Pixel Water/Pixel Water
+  m_Shader: {fileID: 4800000, guid: fb2bece584ef8de46908093f3ebc0a23, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientWaveMul: 0
+    - _BlurAmountDeep: 2
+    - _BlurAmountShallow: 0
+    - _DistortionScale: 0.6
+    - _DistortionSpeed: 1
+    - _DistortionStrength: 0
+    - _LightShaftDepth: 2
+    - _LightShaftPower: 2
+    - _LightShaftScale: 1.4
+    - _LightShaftSpeed: 0.7
+    - _LightShaftTilt: -0.2
+    - _StencilReference: 123
+    - _SurfaceDistortionMul: 5
+    - _SurfaceThicknessLower: 1
+    - _SurfaceThicknessUpper: 1
+    m_Colors:
+    - _AmbientWaveAmptitude: {r: 0.01, g: 0.007, b: 0.003, a: 0.01}
+    - _AmbientWaveFrequency: {r: 2, g: 4, b: 8, a: 6}
+    - _AmbientWaveSpeed: {r: 4, g: -7, b: 10, a: 0.5}
+    - _LightShaftColor: {r: 0.21698111, g: 0.21698111, b: 0.21698111, a: 0.4}
+    - _SurfaceColorLower: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0.2}
+    - _SurfaceColorUpper: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0.30588236}
+    - _UnderwaterTintDeep: {r: 0, g: 0, b: 0, a: 1}
+    - _UnderwaterTintShallow: {r: 0.4528302, g: 0.4528302, b: 0.4528302, a: 1}
+    - _WaterColorDeep: {r: 0, g: 0, b: 0, a: 0.101960786}
+    - _WaterColorShallow: {r: 0, g: 0, b: 0, a: 0.49019608}
+  m_BuildTextureStacks: []
 --- !u!1 &1138754537
 GameObject:
   m_ObjectHideFlags: 0
@@ -11487,12 +11694,12 @@ Transform:
   m_GameObject: {fileID: 1363924554}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.71, y: 4.55, z: 0}
+  m_LocalPosition: {x: -8.14, y: 4.55, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 35646140}
-  m_Father: {fileID: 101824298}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1397227298 stripped
 Transform:
@@ -11667,6 +11874,58 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!21 &1441632222
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cainos/Interactive Pixel Water/Pixel Water
+  m_Shader: {fileID: 4800000, guid: fb2bece584ef8de46908093f3ebc0a23, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientWaveMul: 1
+    - _BlurAmountDeep: 12
+    - _BlurAmountShallow: 2
+    - _DistortionScale: 0.6
+    - _DistortionSpeed: 1
+    - _DistortionStrength: 0.5
+    - _LightShaftDepth: 2
+    - _LightShaftPower: 2
+    - _LightShaftScale: 1.4
+    - _LightShaftSpeed: 0.7
+    - _LightShaftTilt: -0.2
+    - _StencilReference: 123
+    - _SurfaceDistortionMul: 5
+    - _SurfaceThicknessLower: 1
+    - _SurfaceThicknessUpper: 1
+    m_Colors:
+    - _AmbientWaveAmptitude: {r: 0.01, g: 0.007, b: 0.003, a: 0.01}
+    - _AmbientWaveFrequency: {r: 1, g: 2, b: 4, a: 3}
+    - _AmbientWaveSpeed: {r: 4, g: -7, b: 10, a: 0.5}
+    - _LightShaftColor: {r: 0, g: 0, b: 0, a: 0}
+    - _SurfaceColorLower: {r: 0.8396226, g: 0.53806806, b: 0.20990565, a: 0.69803923}
+    - _SurfaceColorUpper: {r: 1, g: 0.83399725, b: 0.57254905, a: 0.8235294}
+    - _UnderwaterTintDeep: {r: 0.5294118, g: 0.41960785, b: 0.30588236, a: 1}
+    - _UnderwaterTintShallow: {r: 0.5283019, g: 0.42078424, b: 0.3065148, a: 1}
+    - _WaterColorDeep: {r: 1, g: 0.43921572, b: 0, a: 1}
+    - _WaterColorShallow: {r: 0.9529412, g: 0.66290027, b: 0.10196078, a: 0.69803923}
+  m_BuildTextureStacks: []
 --- !u!1 &1443730350
 GameObject:
   m_ObjectHideFlags: 0
@@ -14219,6 +14478,58 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1710565135}
   m_CullTransparentMesh: 1
+--- !u!21 &1711578955
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cainos/Interactive Pixel Water/Pixel Water
+  m_Shader: {fileID: 4800000, guid: fb2bece584ef8de46908093f3ebc0a23, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientWaveMul: 1
+    - _BlurAmountDeep: 12
+    - _BlurAmountShallow: 2
+    - _DistortionScale: 0.6
+    - _DistortionSpeed: 1
+    - _DistortionStrength: 0.5
+    - _LightShaftDepth: 2
+    - _LightShaftPower: 2
+    - _LightShaftScale: 1.4
+    - _LightShaftSpeed: 0.7
+    - _LightShaftTilt: -0.2
+    - _StencilReference: 123
+    - _SurfaceDistortionMul: 5
+    - _SurfaceThicknessLower: 1
+    - _SurfaceThicknessUpper: 1
+    m_Colors:
+    - _AmbientWaveAmptitude: {r: 0.01, g: 0.007, b: 0.003, a: 0.01}
+    - _AmbientWaveFrequency: {r: 1, g: 2, b: 4, a: 3}
+    - _AmbientWaveSpeed: {r: 4, g: -7, b: 10, a: 0.5}
+    - _LightShaftColor: {r: 0, g: 0, b: 0, a: 0}
+    - _SurfaceColorLower: {r: 0.8396226, g: 0.53806806, b: 0.20990565, a: 0.69803923}
+    - _SurfaceColorUpper: {r: 1, g: 0.83399725, b: 0.57254905, a: 0.8235294}
+    - _UnderwaterTintDeep: {r: 0.5294118, g: 0.41960785, b: 0.30588236, a: 1}
+    - _UnderwaterTintShallow: {r: 0.5283019, g: 0.42078424, b: 0.3065148, a: 1}
+    - _WaterColorDeep: {r: 1, g: 0.43921572, b: 0, a: 1}
+    - _WaterColorShallow: {r: 0.9529412, g: 0.66290027, b: 0.10196078, a: 0.69803923}
+  m_BuildTextureStacks: []
 --- !u!1 &1712752581
 GameObject:
   m_ObjectHideFlags: 0
@@ -17165,6 +17476,58 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!21 &2066708716
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cainos/Interactive Pixel Water/Pixel Water
+  m_Shader: {fileID: 4800000, guid: fb2bece584ef8de46908093f3ebc0a23, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AmbientWaveMul: 0
+    - _BlurAmountDeep: 2
+    - _BlurAmountShallow: 0
+    - _DistortionScale: 0.6
+    - _DistortionSpeed: 1
+    - _DistortionStrength: 0
+    - _LightShaftDepth: 2
+    - _LightShaftPower: 2
+    - _LightShaftScale: 1.4
+    - _LightShaftSpeed: 0.7
+    - _LightShaftTilt: -0.2
+    - _StencilReference: 123
+    - _SurfaceDistortionMul: 5
+    - _SurfaceThicknessLower: 1
+    - _SurfaceThicknessUpper: 1
+    m_Colors:
+    - _AmbientWaveAmptitude: {r: 0.01, g: 0.007, b: 0.003, a: 0.01}
+    - _AmbientWaveFrequency: {r: 2, g: 4, b: 8, a: 6}
+    - _AmbientWaveSpeed: {r: 4, g: -7, b: 10, a: 0.5}
+    - _LightShaftColor: {r: 0.21698111, g: 0.21698111, b: 0.21698111, a: 0.4}
+    - _SurfaceColorLower: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0.2}
+    - _SurfaceColorUpper: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0.30588236}
+    - _UnderwaterTintDeep: {r: 0, g: 0, b: 0, a: 1}
+    - _UnderwaterTintShallow: {r: 0.4528302, g: 0.4528302, b: 0.4528302, a: 1}
+    - _WaterColorDeep: {r: 0, g: 0, b: 0, a: 0.101960786}
+    - _WaterColorShallow: {r: 0, g: 0, b: 0, a: 0.49019608}
+  m_BuildTextureStacks: []
 --- !u!1 &2068101479
 GameObject:
   m_ObjectHideFlags: 0
@@ -18215,3 +18578,4 @@ SceneRoots:
   - {fileID: 951109395}
   - {fileID: 1935306230}
   - {fileID: 262774809}
+  - {fileID: 1363924559}
