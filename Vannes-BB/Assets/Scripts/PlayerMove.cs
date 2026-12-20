@@ -71,7 +71,6 @@ public class PlayerMove : MonoBehaviour
 
         if (fuel > 0)
         {
-            JetPackFuel.SetActive(true);
             fuelUI.fillAmount = fuel / 100;
             if ((Input.GetKey(KeyCode.Space) || Input.GetKey(KeyCode.UpArrow)))
             {
@@ -125,6 +124,7 @@ public class PlayerMove : MonoBehaviour
     public void EquipJetpack(float amt)
     {
         jetpackOff.SetActive(true);
+        JetPackFuel.SetActive(true);
         fuel = amt;
     }
 
