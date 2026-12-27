@@ -19,6 +19,7 @@ public class PlayerMove : MonoBehaviour
     public GameObject jetpackOff;
     public GameObject jetpackOn;
     public float fuel = 0;
+    public float fuelRate = 1f;
     public GameObject collected = null;
     public GameObject JetPackFuel;
     public Image fuelUI;
@@ -77,7 +78,7 @@ public class PlayerMove : MonoBehaviour
                 jetpackOff.SetActive(false);
                 jetpackOn.SetActive(true);
                 rb.AddForce(Vector3.up + (transform.up * 2));
-                fuel -= Time.deltaTime;
+                fuel -= fuelRate * Time.deltaTime;
             }
             if ((Input.GetKeyUp(KeyCode.Space) || Input.GetKeyUp(KeyCode.UpArrow)))
             {
@@ -90,6 +91,8 @@ public class PlayerMove : MonoBehaviour
             jetpackOff.SetActive(false);
             jetpackOn.SetActive(false);
         }
+
+
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -102,6 +105,12 @@ public class PlayerMove : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        if (collision.gameObject.CompareTag("FuelCan"))
+        {
+            fuel += 30;
+            Destroy(collision.gameObject);
+        }
+       
         if (collision.gameObject.tag == ("Bounce Pad"))
         {
             Animator bouncePadAnimator = collision.gameObject.GetComponent<Animator>();
@@ -127,7 +136,4 @@ public class PlayerMove : MonoBehaviour
         JetPackFuel.SetActive(true);
         fuel = amt;
     }
-
-    
-
 }
